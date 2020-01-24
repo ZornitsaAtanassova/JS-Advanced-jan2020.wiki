@@ -4,7 +4,7 @@
 
 ## :sparkles: Simulation of Queue and Stack by array methods - push(); pop(); shift();
 
-![Image of Queue and Stack simulation by array methods - push(); pop(); shift();](https://github.com/ZornitsaAtanassova/JS-Advanced-jan2020/blob/master/my-Wikies/Queue-Stack_in-JS.png)
+![Image of Queue and Stack simulation by array methods - push(); pop(); shift();](https://github.com/ZornitsaAtanassova/JS-Advanced-jan2020/blob/master/my-Wikies/Infographics/Queue-Stack_in-JS.png)
 
 ***
 
