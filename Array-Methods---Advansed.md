@@ -1,5 +1,8 @@
 ## _<p align=center>Quick Reference:</p>_ _<p align=center>A simple description of the [array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) methods</p>_
-_<p align=center>Simulation of Queue and Stack by array methods:</p>_
+
+***
+
+## :sparkles: Simulation of Queue and Stack by array methods - push(); pop(); shift();
 
 ![Image of Queue and Stack simulation by array methods - push(); pop(); shift();](https://github.com/ZornitsaAtanassova/JS-Advanced-jan2020/blob/master/my-Wikies/Queue-Stack_in-JS.png)
 
