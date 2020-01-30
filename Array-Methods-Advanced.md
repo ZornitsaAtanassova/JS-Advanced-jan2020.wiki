@@ -12,9 +12,9 @@
 
 Method description | Returns | Changes the array | Does not change the array |
 ------------ | ------------- |------------- | ------------- |
-[*unshift();*](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift) Add to the front of an Array | new **length** of the array | :heavy_check_mark: | :heavy_multiplication_x: |
+[*unshift( _--value1--,...,--valueN--_ );*](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift) Add to the front of an Array | new **length** of the array | :heavy_check_mark: | :heavy_multiplication_x: |
 [*shift();*](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/shift) Remove from the front of an Array | that removed **element** | :heavy_check_mark: | :heavy_multiplication_x: |
-[*push();*](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push) Add to the end of an Array | new **length** of the array | :heavy_check_mark: | :heavy_multiplication_x: |
+[*push( _--value1--,...,--valueN--_ );*](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push) Add to the end of an Array | new **length** of the array | :heavy_check_mark: | :heavy_multiplication_x: |
 [*pop();*](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop) Remove from the end of an Array | that removed **element** | :heavy_check_mark: | :heavy_multiplication_x: |
 [*sort();*](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) Sorts the elements of an array. Converting the elements into strings, then comparing their sequences of UTF-16 code | sorted **array** |:heavy_check_mark: | :heavy_multiplication_x: |
 [*reverse();*](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reverse) Reverses an array | reversed **array** | :heavy_check_mark: | :heavy_multiplication_x: |
@@ -26,7 +26,7 @@ Method description | Returns | Changes the array | Does not change the array |
 [*map();*](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) Creates a new array. Loop over an Array and executes a provided function once for each array element | **new array** | :heavy_multiplication_x: | :heavy_check_mark: |
 [*filter();*](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter) Creates a new array with all elements that **pass the test** implemented by the provided function | **new array** | :heavy_multiplication_x: | :heavy_check_mark: |
 [*slice();*](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice) Copy a portion(or all) of an array into a new array object selected from begin to end (end not included) | **new array** | :heavy_multiplication_x: | :heavy_check_mark: |
-[*splice();*](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice) Changes the contents of an array by **removing** or **replacing** existing elements and/or **adding** new elements | **changed array** and **new array** | :heavy_check_mark: | :heavy_multiplication_x: |
+[*splice( _--from index--_, _--remove how match--_, _--add value1--_,...,_--add valueN--_ );*](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice) Changes the contents of an array by **removing** or **replacing** existing elements and/or **adding** new elements | **changed array** and **new array** | :heavy_check_mark: | :heavy_multiplication_x: |
  |  |  |  |  | 
 ---
 ## :owl: Table with simple examples:
