@@ -40,9 +40,9 @@ Examples | Returns | Original array state |
 ```arr.push('c', 'some2');``` | ```4``` | **```['a', 'b', 'c', 'some2']```** |
 ```arr.pop();``` | ```some2``` | **```['a', 'b', 'c']```** |
 *`1 case:`* ```arr.sort((a, b) => b.localeCompare(a));``` | ```['c', 'b', 'a']``` | **```['c', 'b', 'a']```** |
-*`2 case:`* ```arr.sort((a, b) => a < b);``` | ```['c', 'b', 'a']``` | **```['c', 'b', 'a']```** |
+*`2 case:`* ```arr.sort((a, b) => a - b);``` | ```['a', 'b', 'c']``` | **```['a', 'b', 'c']```** |
+*`4 case:`* ```arr.sort((a, b) => b - a);``` | ```['c', 'b', 'a']``` | **```['c', 'b', 'a']```** |
 *`3 case:`* ```arr.sort();``` | ```['a', 'b', 'c']``` | **```['a', 'b', 'c']```** |
-*`4 case:`* ```arr.sort((a, b) => a.localeCompare(b));``` | ```['c', 'b', 'a']``` | **```['c', 'b', 'a']```** |
 ```arr.reverse();``` | ```['a', 'b', 'c']``` | **```['a', 'b', 'c']```** |
 ```arr.indexOf('c', 1);``` | ```2``` | ```['a', 'b', 'c']``` |
 ```arr.include('d');``` | ```false``` | ```['a', 'b', 'c']``` |
